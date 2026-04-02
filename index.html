@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HAKA Sports | Academia de Artes Marciais em Curitiba</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0e0e0e;
+color:#fff;
+line-height:1.6;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+header{
+background:#000;
+padding:20px 0;
+position:sticky;
+top:0;
+z-index:999;
+border-bottom:1px solid #1f1f1f;
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:#e50914;
+letter-spacing:1px;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#e50914;
+}
+
+.hero{
+height:90vh;
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.9)),
+url("https://images.unsplash.com/photo-1555597673-b21d5c935865");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+text-align:center;
+}
+
+.hero-content{
+width:100%;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:35px;
+color:#ccc;
+}
+
+.btn{
+display:inline-block;
+background:#e50914;
+padding:15px 35px;
+color:white;
+font-weight:600;
+text-decoration:none;
+border-radius:6px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#b00710;
+}
+
+section{
+padding:90px 0;
+}
+
+.section-title{
+text-align:center;
+font-size:36px;
+margin-bottom:50px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:#171717;
+padding:35px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+background:#1f1f1f;
+}
+
+.card h3{
+color:#e50914;
+margin-bottom:15px;
+}
+
+.benefits{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+text-align:center;
+}
+
+.benefit{
+background:#171717;
+padding:25px;
+border-radius:8px;
+}
+
+.review{
+background:#171717;
+padding:25px;
+border-radius:8px;
+margin-bottom:20px;
+}
+
+.cta{
+background:#e50914;
+text-align:center;
+padding:80px 20px;
+}
+
+.cta h2{
+font-size:36px;
+margin-bottom:20px;
+}
+
+.cta p{
+margin-bottom:30px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:8px 0;
+font-size:18px;
+}
+
+footer{
+background:#000;
+text-align:center;
+padding:25px;
+font-size:14px;
+color:#aaa;
+}
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+padding:16px 20px;
+border-radius:50px;
+color:white;
+font-weight:600;
+text-decoration:none;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:34px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.section-title{
+font-size:28px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container nav">
+
+<div class="logo">HAKA Sports</div>
+
+<nav>
+<a href="#sobre">Sobre</a>
+<a href="#modalidades">Modalidades</a>
+<a href="#avaliacoes">Avaliações</a>
+<a href="#contato">Contato</a>
+</nav>
+
+</div>
+</header>
+
+<section class="hero">
+
+<div class="container hero-content">
+
+<h1>Treine Corpo e Mente</h1>
+
+<p>Artes marciais e pilates para crianças e adultos em Curitiba</p>
+
+<a class="btn" href="https://wa.me/5541984468585">
+Agendar Aula Experimental
+</a>
+
+</div>
+
+</section>
+
+<section id="sobre">
+
+<div class="container">
+
+<h2 class="section-title">Sobre a Academia</h2>
+
+<p style="text-align:center; max-width:750px; margin:auto;">
+A HAKA Sports é uma academia de artes marciais que promove disciplina, saúde física e mental em um ambiente familiar e acolhedor. Com professores experientes e aulas estruturadas, oferecemos treinamento para crianças e adultos que buscam evolução pessoal e qualidade de vida.
+</p>
+
+</div>
+
+</section>
+
+<section id="modalidades">
+
+<div class="container">
+
+<h2 class="section-title">Modalidades</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Artes Marciais Infantil</h3>
+<p>
+Aulas focadas em disciplina, respeito, autoconfiança e desenvolvimento motor.
+</p>
+</div>
+
+<div class="card">
+<h3>Artes Marciais Adulto</h3>
+<p>
+Treinos completos para condicionamento físico, defesa pessoal e evolução técnica.
+</p>
+</div>
+
+<div class="card">
+<h3>Pilates</h3>
+<p>
+Aulas orientadas com acompanhamento profissional para fortalecimento e postura.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Por que treinar na HAKA Sports?</h2>
+
+<div class="benefits">
+
+<div class="benefit">Ambiente familiar e acolhedor</div>
+
+<div class="benefit">Professores experientes</div>
+
+<div class="benefit">Estrutura organizada</div>
+
+<div class="benefit">Aulas para todas as idades</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="avaliacoes">
+
+<div class="container">
+
+<h2 class="section-title">Avaliações dos Alunos</h2>
+
+<div class="review">
+⭐ ⭐ ⭐ ⭐ ⭐  
+"Ambiente limpo, organizado e extremamente familiar. Recomendo de olhos fechados!"
+</div>
+
+<div class="review">
+⭐ ⭐ ⭐ ⭐ ⭐  
+"Ensina luta para crianças ajudando na disciplina e autoconfiança."
+</div>
+
+<div class="review">
+⭐ ⭐ ⭐ ⭐ ⭐  
+"A aula de pilates é muito bem planejada e com acompanhamento constante."
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Agende sua Aula Experimental</h2>
+
+<p>Venha conhecer a academia e faça parte da família HAKA Sports</p>
+
+<a class="btn" href="https://wa.me/5541984468585">
+Falar no WhatsApp
+</a>
+
+</section>
+
+<section id="contato">
+
+<div class="container contact">
+
+<h2 class="section-title">Contato</h2>
+
+<p>📍 R. Feliciano Batista Scussiato, 7013</p>
+
+<p>Cidade Industrial de Curitiba - PR</p>
+
+<p>📞 (41) 98446-8585</p>
+
+<p>⭐ 4,9 estrelas no Google</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 HAKA Sports - Todos os direitos reservados
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5541984468585">
+WhatsApp
+</a>
+
+</body>
+</html>
